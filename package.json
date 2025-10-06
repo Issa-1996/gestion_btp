@@ -1,0 +1,31 @@
+{
+  "name": "btp-gestion",
+  "version": "1.0.0",
+  "description": "Application de gestion de chantiers BTP",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@popperjs/core": "^2.11.6",
+    "bootstrap": "^5.2.3",
+    "bootstrap-icons": "^1.10.3",
+    "chart.js": "^4.2.1",
+    "sweetalert2": "^11.7.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.0.0",
+    "autoprefixer": "^10.4.13",
+    "laravel-vite-plugin": "^0.7.5",
+    "postcss": "^8.4.21",
+    "sass": "^1.57.1",
+    "vite": "^4.1.4"
+  },
+  "browserslist": [
+    "> 1%",
+    "last 2 versions",
+    "not dead"
+  ]
+}

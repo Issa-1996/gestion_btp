@@ -1,0 +1,144 @@
+# Dependencies
+/node_modules
+/vendor
+
+# Environment files
+.env
+.env.*.local
+!.env.example
+
+# Logs
+/storage/logs/*.log
+
+# Cache
+/storage/framework/cache/
+/storage/framework/views/
+/storage/framework/sessions/
+/bootstrap/cache/
+
+# IDE specific files
+.idea
+.vscode
+*.sublime-*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Local development
+/public/storage
+/storage/app/public/*
+!/storage/app/public/.gitkeep
+
+# Testing
+/coverage
+.phpunit.result.cache
+
+# Build assets
+/public/hot
+/public/storage
+/public/js/
+/public/css/
+
+# Local config overrides
+config/local.php
+
+# Debugbar
+/storage/debugbar/
+
+# Backup files
+*.bak
+*.swp
+*~
+
+# Local environment
+Homestead.yaml
+Homestead.json
+Homestead.yaml
+/.vagrant
+
+# Laravel 4 specific
+bootstrap/compiled.php
+app/storage/
+
+# Laravel 5 & Lumen specific
+public/storage
+public/hot
+
+# Laravel 5 & Lumen specific with changed public path
+public_html/storage
+public_html/hot
+
+# Laravel 5 & Lumen specific with changed public path
+public_html/public/storage
+public_html/public/hot
+
+# Laravel 5 & Lumen specific with changed public path
+public_html/public_html/storage
+public_html/public_html/hot
+
+# ignore assets and user uploads
+/public/uploads
+/public/export
+
+# IDE specific files
+.idea
+.vscode
+*.sublime-*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Local environment files
+.env.local
+.env.*.local
+
+# Debug logs
+*.log
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Composer
+composer.lock
+
+# NPM
+package-lock.json
+yarn.lock
+
+# Local development
+/public/hot
+/public/storage
+
+# Testing
+/coverage
+.phpunit.result.cache
+
+# Build assets
+/public/build
+/public/mix-manifest.json
+
+# Local config overrides
+config/local.php
+
+# Debugbar
+/storage/debugbar/
+
+# Backup files
+*.bak
+*.swp
+*~
